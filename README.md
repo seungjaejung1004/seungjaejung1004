@@ -17,9 +17,11 @@
 
 ***
 ### 📃 paper
-|Paper|Publication|Year|
+| Title | Venue | Status |
 |---|---|---|
-|생성형 비디오를 활용한 캐릭터 모션 추출 및 리깅 자동화|한국 디지털 콘텐츠 학회|25.11|
+| Temporal Robust Watermarking | CVPR | Under Review |
+| 생성형 비디오를 활용한 캐릭터 모션 추출 및 리깅 자동화 | 한국디지털콘텐츠학회 | Under Review |
+| 생성형 비디오를 활용한 캐릭터 모션 추출 및 리깅 자동화 | 한국디지털콘텐츠학회 | Accepted |
 
 ***
 ### 🏆 Awards
