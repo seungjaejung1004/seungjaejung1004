@@ -19,7 +19,7 @@
 ### 📃 paper
 | Title | Venue | Status |
 |---|---|---|
-| Temporal Robust Watermarking | CVPR | Under Review |
+| Anonymous | CVPR | Under Review |
 | 초심자를 위한 인터랙티브 비주얼 딥러닝 교육 플랫폼 VisAIble의 설계와 평가 | 한국디지털콘텐츠학회지(KCI) | Under Review |
 | 생성형 비디오를 활용한 캐릭터 모션 추출 및 리깅 자동화 | 한국디지털콘텐츠학회 | Accepted |
 
